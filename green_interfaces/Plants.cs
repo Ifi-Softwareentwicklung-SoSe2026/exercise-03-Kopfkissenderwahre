@@ -61,4 +61,8 @@ public class ChestnutTree : Plants, ICookable, IWoodProducer
     {
         return "Kastanienbaum";
     }
+    public string GetCookingSuggestion()
+    {
+        return "cookable";
+    }
 }
