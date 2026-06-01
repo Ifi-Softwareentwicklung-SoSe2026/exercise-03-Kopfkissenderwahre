@@ -10,8 +10,11 @@ interface IWoodProducer
 }
 
 public abstract class Plants {
+    public string Name {get; set;}
+    public int Alter {get; set;}
     protected Plants(string name, int alter) {
-        
+        Name = name;
+        Alter = alter;
     }
     public abstract string GetDescription();
 }
@@ -44,7 +47,7 @@ public class Pumpkin : Plants, ICookable
         return "Kürbis";
     }
 }
-public class ChestnutTree : Plants, IWoodProducer
+public class ChestnutTree : Plants, ICookable, IWoodProducer
 {
     public ChestnutTree(string name, int alter) : base(name, alter)
     {
